@@ -1,0 +1,9 @@
+rule all:
+    input:
+        "results/test.txt"
+
+rule test:
+    output:
+        "results/test.txt"
+    shell:
+        "echo 'INABIO pipeline working' > {output}"

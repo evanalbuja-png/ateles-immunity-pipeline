@@ -1,0 +1,13 @@
+name: ateles-bioinfo
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - snakemake
+  - biopython
+  - pandas
+  - numpy
+  - mafft
+  - trimal
+  - iqtree
+  - git
