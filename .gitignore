@@ -4,3 +4,6 @@ __pycache__/
 results/*
 data/raw/*
 logs/*
+# Genome datasets (large files)
+data/genomes/*.zip
+data/genomes/organized/
