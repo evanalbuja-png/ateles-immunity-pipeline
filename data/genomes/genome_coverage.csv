@@ -1,0 +1,10 @@
+Especie,Genoma_ensamblado_fna,Anotacion_gff3,Proteoma_faa,Estado_calidad,Notas
+Ateles_fusciceps,Ateles_fusciceps.fna,NO,NO,Genome only,GCA_036589455.2_USFQ_Afusci_2; sin anotacion NCBI asociada
+Aotus_nancymaae,Aotus_nancymaae.fna,Aotus_nancymaae.gff3,Aotus_nancymaae.faa,Completo,GCF_000952055.2
+Callithrix_jacchus,Callithrix_jacchus.fna,Callithrix_jacchus.gff3,Callithrix_jacchus.faa,Completo,GCF_000004665.1
+Saimiri_boliviensis,Saimiri_boliviensis.fna,Saimiri_boliviensis.gff3,Saimiri_boliviensis.faa,Completo,GCF_048565385.1
+Cebus_imitator,Cebus_imitator.fna,Cebus_imitator.gff3,Cebus_imitator.faa,Completo,GCF_001604975.1
+Sapajus_apella,Sapajus_apella.fna,Sapajus_apella.gff3,Sapajus_apella.faa,Completo,GCF_009761245.1
+Macaca_mulatta,Macaca_mulatta.fna,Macaca_mulatta.gff3,Macaca_mulatta.faa,Completo,GCF_000002255.3
+Pan_troglodytes,Pan_troglodytes.fna,Pan_troglodytes.gff3,Pan_troglodytes.faa,Completo,GCF_000001515.7
+Homo_sapiens,Homo_sapiens.fna,Homo_sapiens.gff3,Homo_sapiens.faa,Completo,GCF_000001405.40

@@ -1,0 +1,10 @@
+Species	Assembly	Accession	Status
+Ateles_fusciceps	USFQ_Afusci_2	GCA_036589455.2	Genome only
+Aotus_nancymaae	Anan_2.0	GCF_000952055.2	Complete
+Callithrix_jacchus	Callithrix_jacchus-3.2	GCF_000004665.1	Complete
+Saimiri_boliviensis	mSaiBol1.pri	GCF_048565385.1	Complete
+Cebus_imitator	Cebus_imitator-1.0	GCF_001604975.1	Complete
+Sapajus_apella	GSC_monkey_1.0	GCF_009761245.1	Complete
+Macaca_mulatta	Mmul_051212	GCF_000002255.3	Complete
+Pan_troglodytes	Pan_tro_3.0	GCF_000001515.7	Complete
+Homo_sapiens	GRCh38.p14	GCF_000001405.40	Complete

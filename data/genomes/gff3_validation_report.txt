@@ -1,0 +1,49 @@
+
+Validating Aotus_nancymaae
+Aotus_nancymaae: OK
+  Features: 1313332
+  Invalid lines: 0
+  Genome contigs: 28922
+Ateles_fusciceps: NO GFF3 (skip)
+
+Validating Callithrix_jacchus
+Callithrix_jacchus: OK
+  Features: 1288577
+  Invalid lines: 0
+  Genome contigs: 14205
+
+Validating Cebus_imitator
+Cebus_imitator: OK
+  Features: 1556165
+  Invalid lines: 0
+  Genome contigs: 7156
+
+Validating Homo_sapiens
+Homo_sapiens: OK
+  Features: 4932571
+  Invalid lines: 0
+  Genome contigs: 705
+
+Validating Macaca_mulatta
+Macaca_mulatta: OK
+  Features: 748898
+  Invalid lines: 0
+  Genome contigs: 122145
+
+Validating Pan_troglodytes
+Pan_troglodytes: OK
+  Features: 2427989
+  Invalid lines: 0
+  Genome contigs: 44449
+
+Validating Saimiri_boliviensis
+Saimiri_boliviensis: OK
+  Features: 1806889
+  Invalid lines: 0
+  Genome contigs: 62
+
+Validating Sapajus_apella
+Sapajus_apella: OK
+  Features: 1905877
+  Invalid lines: 0
+  Genome contigs: 17902
