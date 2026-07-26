@@ -1,9 +1,35 @@
-.snakemake/
+# Results: ignore all by default
+results/*
+
+# Keep restriction factor reports
+!results/logs/
+!results/logs/restriction_factor_extraction_report.tsv
+!results/logs/restriction_factor_coverage.tsv
+
+# Keep TRIM5 domain validation summary
+!results/domain_validation/
+!results/domain_validation/TRIM5/
+!results/domain_validation/TRIM5/TRIM5_SPRY_summary.tsv
+!results/domain_validation/TRIM5/TRIM5_hmmscan.log
+
+# Ignore heavy downloaded databases
+data/pfam/
+data/proteomes/
+
+# Logs: ignore generated logs
+logs/*
+
+# Keep weekly progress log
+!logs/progreso_semanal.md
+
+# Python
 __pycache__/
 *.pyc
-results/*
+
+# Raw data
 data/raw/*
-logs/*
+
 # Genome datasets (large files)
 data/genomes/*.zip
 data/genomes/organized/
+.snakemake/

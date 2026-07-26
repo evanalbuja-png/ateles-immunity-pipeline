@@ -1,0 +1,34 @@
+Species	Gene	GeneID	TranscriptID	ProteinID	Found	Isoforms	LongestCDS_nt	ProteinAA	CompleteCDS	Warning	LowConfidence	Status	ProteinSource
+Aotus_nancymaae	APOBEC3H	105721801	XM_012458979.2	XP_012314402.1	YES	5	729	243	True		False	genomic_translation	OK
+Aotus_nancymaae	APOBEC3G	105721800	NM_001308530.1	NP_001295459.1	YES	1	843	281	True	CDS_exception=annotated by transcript or proteomic data | CDS_partial=true | mRNA_exception=annotated by transcript or proteomic data | mRNA_partial=true	True	genomic_translation	OK
+Aotus_nancymaae	BST2	105711059	XM_021669213.1	XP_021524888.1	YES	1	576	192	True		False	genomic_translation	OK
+Aotus_nancymaae	TRIM5	NOT_ANNOTATED	-	-	no aparece como gene= en el gff3
+Ateles_fusciceps	-	NO_FILES	-	-	gff3/fna no encontrado
+Callithrix_jacchus	APOBEC3H	100412309	XM_017963597.1	XP_017819086.1	YES	1	531	177	True	mRNA_exception=annotated by transcript or proteomic data | mRNA_partial=true	True	genomic_translation	OK
+Callithrix_jacchus	APOBEC3G	100397628	NM_001267742.1	NP_001254671.1	YES	1	851	283	False	Partial CDS (2 nt recortado(s) para traducción) | STOP_INTERNO x11 | CDS_exception=annotated by transcript or proteomic data | CDS_partial=true | mRNA_exception=annotated by transcript or proteomic data | mRNA_partial=true	True	refseq	LOW_CONFIDENCE
+Callithrix_jacchus	TRIM5	100385852	XM_002754904.3	XP_002754950.1	YES	3	1485	495	True		False	genomic_translation	OK
+Callithrix_jacchus	BST2	100396388	XM_002761884.4	XP_002761930.2	YES	1	576	192	True		False	genomic_translation	OK
+Cebus_imitator	APOBEC3H	108315303	XM_037744382.1	XP_037600310.1	YES	3	762	254	True		False	genomic_translation	OK
+Cebus_imitator	BST2	108284515	XM_017501246.2	XP_017356735.1	YES	1	570	190	True		False	genomic_translation	OK
+Cebus_imitator	TRIM5	108288364	XM_017507271.2	XP_017362760.1	YES	2	1485	495	True		False	genomic_translation	OK
+Cebus_imitator	APOBEC3G	NOT_ANNOTATED	-	-	no aparece como gene= en el gff3
+Homo_sapiens	TRIM5	85363	NM_033034.3	NP_149023.2	YES	12	1482	494	True		False	genomic_translation	OK
+Homo_sapiens	BST2	684	NM_004335.4	NP_004326.1	YES	1	543	181	True		False	genomic_translation	OK
+Homo_sapiens	APOBEC3G	60489	NM_021822.4	NP_068594.1	YES	4	1155	385	True		False	genomic_translation	OK
+Homo_sapiens	APOBEC3H	164668	XM_011529990.3	XP_011528292.1	YES	7	612	204	True		False	genomic_translation	OK
+Macaca_mulatta	APOBEC3G	574398	XM_001094452.2	XP_001094452.2	YES	1	1155	385	True		False	genomic_translation	OK
+Macaca_mulatta	APOBEC3H	723811	NM_001042372.1	NP_001035831.1	YES	1	633	211	True	CDS_exception=mismatches in translation | mRNA_exception=mismatches in transcription	True	genomic_translation	OK
+Macaca_mulatta	TRIM5	574288	NM_001032910.1	NP_001028082.1	YES	1	1494	498	True	CDS_exception=mismatches in translation | mRNA_exception=unclassified transcription discrepancy | mRNA_partial=true	True	genomic_translation	OK
+Macaca_mulatta	BST2	719092	NM_001161666.1	NP_001155138.1	YES	1	549	183	True	CDS_exception=mismatches in translation | mRNA_exception=mismatches in transcription	True	genomic_translation	OK
+Pan_troglodytes	TRIM5	503563	XM_016919890.1	XP_016775379.1	YES	8	1482	494	True		False	genomic_translation	OK
+Pan_troglodytes	BST2	455837	XM_009434956.1	XP_009433231.1	YES	2	558	186	True		False	genomic_translation	OK
+Pan_troglodytes	APOBEC3G	449577	XM_016939191.1	XP_016794680.1	YES	3	1395	465	True		False	genomic_translation	OK
+Pan_troglodytes	APOBEC3H	470214	XM_009438320.2	XP_009436595.1	YES	3	552	184	True		False	genomic_translation	OK
+Saimiri_boliviensis	TRIM5	101032043	XM_010334225.3	XP_010332527.1	YES	2	1485	495	True		False	genomic_translation	OK
+Saimiri_boliviensis	BST2	101032282	XM_003942267.4	XP_003942316.1	YES	1	576	192	True		False	genomic_translation	OK
+Saimiri_boliviensis	APOBEC3H	101035068	XM_010343583.2	XP_010341885.2	YES	1	579	193	True		False	genomic_translation	OK
+Saimiri_boliviensis	APOBEC3G	NOT_ANNOTATED	-	-	no aparece como gene= en el gff3
+Sapajus_apella	TRIM5	116525024	XM_032240536.1	XP_032096427.1	YES	3	1485	495	True		False	genomic_translation	OK
+Sapajus_apella	APOBEC3H	116542283	XM_032267124.1	XP_032123015.1	YES	1	636	212	True		False	genomic_translation	OK
+Sapajus_apella	BST2	116542790	XM_032267936.1	XP_032123827.1	YES	1	570	190	True		False	genomic_translation	OK
+Sapajus_apella	APOBEC3G	NOT_ANNOTATED	-	-	no aparece como gene= en el gff3
