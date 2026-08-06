@@ -1,0 +1,50 @@
+Species	Gene	GeneID	TranscriptID	ProteinID	Found	Isoforms	LongestCDS_nt	ProteinAA	CompleteCDS	Warning	LowConfidence	Status	ProteinSource
+Aotus_nancymaae	CD4	105731187	NM_001308523.1	NP_001295452.1	YES	2	1374	458	True	CDS_exception=annotated by transcript or proteomic data | mRNA_exception=annotated by transcript or proteomic data	True	OK	genomic_translation
+Aotus_nancymaae	ACE2	105705080	XM_012434682.2	XP_012290105.1	YES	1	2418	806	True		False	OK	genomic_translation
+Aotus_nancymaae	OAS2	105728833	XM_021675508.1	XP_021531183.1	YES	1	2061	687	True	CDS_exception=unclassified translation discrepancy | mRNA_exception=unclassified transcription discrepancy	True	OK	genomic_translation
+Aotus_nancymaae	OAS1	105728836	XM_021675512.1	XP_021531187.1	YES	5	1380	460	True		False	OK	genomic_translation
+Aotus_nancymaae	MX1	105712160	XM_012445105.2	XP_012300528.1	YES	1	1989	663	True		False	OK	genomic_translation
+Aotus_nancymaae	MX2	105712170	XM_021669412.1	XP_021525087.1	YES	1	2148	716	True		False	OK	genomic_translation
+Ateles_fusciceps	-	NO_FILES	-	-	gff3/fna no encontrado
+Callithrix_jacchus	CD4	100385000	NM_001267772.1	NP_001254701.1	YES	1	1320	440	True	CDS_exception=annotated by transcript or proteomic data | CDS_partial=true | mRNA_exception=annotated by transcript or proteomic data | mRNA_partial=true	True	OK	genomic_translation
+Callithrix_jacchus	OAS1	100385368	XM_009004700.1	XP_009002948.1	YES	2	1203	401	True		False	OK	genomic_translation
+Callithrix_jacchus	OAS2	103795420	XM_017976392.1	XP_017831881.1	YES	2	2064	688	True		False	OK	genomic_translation
+Callithrix_jacchus	MX2	100407168	XM_017967160.1	XP_017822649.1	YES	1	2148	716	True		False	OK	genomic_translation
+Callithrix_jacchus	MX1	100405704	XM_008986719.2	XP_008984967.1	YES	3	1989	663	True		False	OK	genomic_translation
+Callithrix_jacchus	ACE2	100408882	XM_008988993.1	XP_008987241.1	YES	2	2418	806	True		False	OK	genomic_translation
+Cebus_imitator	OAS1	108314219	XM_017543027.2	XP_017398516.1	YES	2	1203	401	True		False	OK	genomic_translation
+Cebus_imitator	OAS2	108314247	XM_017543110.2	XP_017398599.1	YES	2	2064	688	True		False	OK	genomic_translation
+Cebus_imitator	MX1	108311238	XM_037742069.1	XP_037597997.1	YES	2	1989	663	True		False	OK	genomic_translation
+Cebus_imitator	MX2	108311237	XM_017538614.2	XP_017394103.1	YES	2	2148	716	True		False	OK	genomic_translation
+Cebus_imitator	ACE2	108291904	XM_017512376.2	XP_017367865.1	YES	2	2418	806	True		False	OK	genomic_translation
+Cebus_imitator	CD4	108295007	XM_037734412.1	XP_037590340.1	YES	2	1434	478	True		False	OK	genomic_translation
+Homo_sapiens	CD4	920	NM_000616.5	NP_000607.1	YES	9	1377	459	True		False	OK	genomic_translation
+Homo_sapiens	OAS1	4938	NM_001032409.3	NP_001027581.1	YES	14	1245	415	True		False	OK	genomic_translation
+Homo_sapiens	OAS2	4939	NM_016817.3	NP_058197.2	YES	3	2160	720	True		False	OK	genomic_translation
+Homo_sapiens	MX2	4600	NM_002463.2	NP_002454.1	YES	11	2148	716	True		False	OK	genomic_translation
+Homo_sapiens	MX1	4599	NM_001144925.2	NP_001138397.1	YES	27	1989	663	True		False	OK	genomic_translation
+Homo_sapiens	ACE2	59272	NM_001371415.1	NP_001358344.1	YES	6	2418	806	True		False	OK	genomic_translation
+Macaca_mulatta	MX1	715186	NM_001079693.1	NP_001073161.1	YES	1	1986	662	True	mRNA_exception=unclassified transcription discrepancy | mRNA_partial=true	True	OK	genomic_translation
+Macaca_mulatta	MX2	780935	NM_001079696.1	NP_001073164.1	YES	1	2019	673	True	CDS_exception=unclassified translation discrepancy | mRNA_exception=unclassified transcription discrepancy	True	OK	genomic_translation
+Macaca_mulatta	CD4	713807	NM_001042662.1	NP_001036127.1	YES	1	1377	459	True	CDS_exception=mismatches in translation | mRNA_exception=unclassified transcription discrepancy	True	OK	genomic_translation
+Macaca_mulatta	OAS1	712265	NM_001083949.1	NP_001077418.1	YES	1	1203	401	True	CDS_exception=mismatches in translation | mRNA_exception=unclassified transcription discrepancy | mRNA_partial=true	True	OK	genomic_translation
+Macaca_mulatta	OAS2	712401	XM_001110954.2	XP_001110954.1	YES	2	2160	720	True		False	OK	genomic_translation
+Macaca_mulatta	ACE2	712790	NM_001135696.1	NP_001129168.1	YES	1	2078	692	False	Partial CDS (2 nt recortado(s) para traducción) | STOP_INTERNO x37 | CDS_exception=unclassified translation discrepancy | mRNA_exception=unclassified transcription discrepancy	True	LOW_CONFIDENCE	refseq
+Pan_troglodytes	CD4	450124	XM_016922511.1	XP_016778000.1	YES	5	1377	459	True		False	OK	genomic_translation
+Pan_troglodytes	OAS1	739129	XM_003952306.3	XP_003952355.2	YES	1	1008	336	True		False	OK	genomic_translation
+Pan_troglodytes	OAS2	739230	XM_001151534.4	XP_001151534.1	YES	1	2160	720	True		False	OK	genomic_translation
+Pan_troglodytes	MX2	747851	XM_016938558.1	XP_016794047.1	YES	11	2196	732	True		False	OK	genomic_translation
+Pan_troglodytes	MX1	474121	XM_009435948.2	XP_009434223.1	YES	14	1989	663	True		False	OK	genomic_translation
+Pan_troglodytes	ACE2	465511	XM_016942979.1	XP_016798468.1	YES	2	2418	806	True		False	OK	genomic_translation
+Saimiri_boliviensis	OAS2	101043239	XM_010342852.3	XP_010341154.2	YES	1	2064	688	True		False	OK	genomic_translation
+Saimiri_boliviensis	OAS1	101043879	XM_010342854.3	XP_010341156.3	YES	5	1380	460	True		False	OK	genomic_translation
+Saimiri_boliviensis	CD4	101028824	XM_003944856.4	XP_003944905.1	YES	1	1374	458	True		False	OK	genomic_translation
+Saimiri_boliviensis	MX1	101040665	XM_003927592.4	XP_003927641.1	YES	3	1989	663	True		False	OK	genomic_translation
+Saimiri_boliviensis	MX2	101040991	XM_074389242.1	XP_074245343.1	YES	2	2148	716	True		False	OK	genomic_translation
+Saimiri_boliviensis	ACE2	101045190	XM_010336623.3	XP_010334925.2	YES	2	2418	806	True		False	OK	genomic_translation
+Sapajus_apella	OAS1	116524846	XM_032240344.1	XP_032096235.1	YES	3	1203	401	True		False	OK	genomic_translation
+Sapajus_apella	OAS2	116524876	XM_032240397.1	XP_032096288.1	YES	2	2064	688	True		False	OK	genomic_translation
+Sapajus_apella	MX1	116550792	XM_032276827.1	XP_032132718.1	YES	3	2094	698	True		False	OK	genomic_translation
+Sapajus_apella	MX2	116550791	XM_032276825.1	XP_032132716.1	YES	2	2148	716	True		False	OK	genomic_translation
+Sapajus_apella	ACE2	116556688	XM_032285963.1	XP_032141854.1	YES	2	2418	806	True		False	OK	genomic_translation
+Sapajus_apella	CD4	116534309	XM_032254632.1	XP_032110523.1	YES	1	1374	458	True		False	OK	genomic_translation

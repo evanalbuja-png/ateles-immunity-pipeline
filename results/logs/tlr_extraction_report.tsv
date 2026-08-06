@@ -1,0 +1,34 @@
+Species	Gene	Found	Isoforms	LongestCDS_nt	Status
+Aotus_nancymaae	TLR3	YES	2	2724	EXTRACTED
+Aotus_nancymaae	TLR4	YES	4	2499	EXTRACTED
+Aotus_nancymaae	TLR1	YES	3	2361	EXTRACTED
+Aotus_nancymaae	TLR2	YES	4	2355	EXTRACTED
+Ateles_fusciceps	-	NO_FILES	-	-	gff3/fna no encontrado
+Callithrix_jacchus	TLR4	YES	1	2419	EXTRACTED
+Callithrix_jacchus	TLR3	YES	3	2715	EXTRACTED
+Callithrix_jacchus	TLR2	YES	1	2355	EXTRACTED
+Callithrix_jacchus	TLR1	YES	2	2361	EXTRACTED
+Cebus_imitator	TLR1	YES	6	2361	EXTRACTED
+Cebus_imitator	TLR4	YES	3	2499	EXTRACTED
+Cebus_imitator	TLR3	YES	2	2715	EXTRACTED
+Cebus_imitator	TLR2	NOT_ANNOTATED	-	-	no aparece como gene= en el gff3
+Homo_sapiens	TLR1	YES	7	2361	EXTRACTED
+Homo_sapiens	TLR2	YES	16	2355	EXTRACTED
+Homo_sapiens	TLR3	YES	1	2715	EXTRACTED
+Homo_sapiens	TLR4	YES	3	2520	EXTRACTED
+Macaca_mulatta	TLR1	YES	1	2361	EXTRACTED
+Macaca_mulatta	TLR2	YES	1	2355	EXTRACTED
+Macaca_mulatta	TLR3	YES	1	2715	EXTRACTED
+Macaca_mulatta	TLR4	YES	1	2481	EXTRACTED
+Pan_troglodytes	TLR1	YES	7	2361	EXTRACTED
+Pan_troglodytes	TLR2	YES	5	2355	EXTRACTED
+Pan_troglodytes	TLR3	YES	2	2715	EXTRACTED
+Pan_troglodytes	TLR4	YES	3	2520	EXTRACTED
+Saimiri_boliviensis	TLR4	YES	3	2499	EXTRACTED
+Saimiri_boliviensis	TLR1	YES	5	2361	EXTRACTED
+Saimiri_boliviensis	TLR3	YES	1	2715	EXTRACTED
+Saimiri_boliviensis	TLR2	YES	1	2355	EXTRACTED
+Sapajus_apella	TLR3	YES	3	2715	EXTRACTED
+Sapajus_apella	TLR2	YES	1	2355	EXTRACTED
+Sapajus_apella	TLR4	YES	3	2499	EXTRACTED
+Sapajus_apella	TLR1	NOT_ANNOTATED	-	-	no aparece como gene= en el gff3

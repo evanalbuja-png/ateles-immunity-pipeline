@@ -156,7 +156,7 @@ def process_species(species):
         with open(rep_prot_file, "w") as f:
             f.write(f">{species}_{gene_symbol}\n{longest_prot}\n")
 
-        rows.append([species, gene_symbol, "YES", len(transcripts), len(longest_seq), "Extraido"])
+        rows.append([species, gene_symbol, "YES", len(transcripts), len(longest_seq), "EXTRACTED"])
         logs.append(f"  OK {gene_symbol}: {len(transcripts)} isoforma(s), CDS mas largo = {len(longest_seq)} nt")
 
     for gene in GENES_TARGET:
