@@ -33,3 +33,11 @@ data/raw/*
 data/genomes/*.zip
 data/genomes/organized/
 .snakemake/
+
+# Generated OrthoFinder input proteomes
+data/genomes/orthofinder_input/
+data/genomes/orthofinder_input_longest/
+data/orthofinder_proteomes/
+
+# Generated OrthoFinder query files
+data/queries/

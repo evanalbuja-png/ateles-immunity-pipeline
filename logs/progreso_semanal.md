@@ -61,3 +61,67 @@ Semana 4 completada - Dataset multi-especie descargado. Limitación: anotación 
   - APOBEC3G en algunas especies con ausencia de anotación `gene=` en GFF3
 
 - Se documentó que la ausencia de anotación no representa ausencia biológica del gen, sino una limitación del ensamblaje/anotación disponible.
+
+# Semana 7 - Integración de extracción de genes inmunes y matriz de cobertura
+
+## Objetivo
+
+Integrar los resultados de extracción de genes inmunes obtenidos durante las semanas anteriores en una matriz consolidada de cobertura por especie.
+
+## Actividades realizadas
+
+* Se corrigió el sistema de generación de cobertura de genes inmunes para evitar reportes inconsistentes entre módulos.
+
+* Se revisó y normalizó la clasificación de estados de extracción para los genes TLR1-TLR4.
+
+* Se estandarizaron los estados de cobertura utilizando categorías homogéneas:
+
+  * EXTRACTED
+  * EXTRACTED_LOW_CONF
+  * EXTRACTED_REFSEQ
+  * GFF3_NOT_ANNOTATED
+  * NOT_FOUND
+
+* Se verificó la integración de:
+
+  * Genes TLR1-TLR4.
+  * Factores de restricción antiviral:
+
+    * TRIM5
+    * APOBEC3G
+    * APOBEC3H
+    * BST2
+    * MX1
+    * MX2
+    * OAS1
+    * OAS2
+  * Genes asociados al hospedador:
+
+    * ACE2
+    * CD4
+
+* Se reemplazó el enfoque de cobertura separado para factores de restricción por una matriz integrada de cobertura génica (`gene_coverage.tsv`).
+
+## Resultados
+
+Se generó una matriz comparativa entre especies con el estado de recuperación de cada gen inmunológico.
+
+Principales resultados:
+
+* La mayoría de especies presentaron extracción exitosa de genes inmunes.
+* Los casos donde un gen no estaba presente como anotación funcional fueron clasificados como `GFF3_NOT_ANNOTATED`.
+* Ateles_fusciceps permanece como caso especial debido a la ausencia de una anotación GFF3 funcional disponible.
+
+## Archivos generados/modificados
+
+* `scripts/build_gene_coverage.py`
+* `scripts/extract_target_genes.py`
+* `scripts/extract_tlr_genes.py`
+* `workflow/Snakefile`
+* `results/logs/gene_coverage.tsv`
+* `results/logs/tlr_extraction_report.tsv`
+* `results/logs/target_gene_extraction_report.tsv`
+
+## Estado
+
+Pipeline de extracción y consolidación de genes inmunes completado. La matriz `gene_coverage.tsv` queda como salida principal para análisis comparativo entre especies.
